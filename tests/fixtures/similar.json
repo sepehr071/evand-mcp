@@ -1,0 +1,28 @@
+{
+  "data": [
+    {
+      "name": "دوره جامع 36 جلسه ای آموزش SPSS",
+      "slug": "دوره-جامع-36-جلسه-ای-آموزش-spss-420378",
+      "start_date": "2025-11-06T08:00:00+0330",
+      "end_date": "2030-03-20T19:00:00+0330",
+      "online": true,
+      "city_name": "",
+      "minimum_ticket_price": 50000,
+      "maximum_ticket_price": 1972000,
+      "organization_name": "دکتر فرزان مددی زاده",
+      "organization_slug": "دکتر-فرزان-مددی-زاده-53807873"
+    },
+    {
+      "name": "پشتیبانی واحد آموزش  مجموعه لیوسا",
+      "slug": "پشتیبانی-واحد-آموزش-مجموعه-لیوسا-08039",
+      "start_date": "2026-12-10T15:00:00+0330",
+      "end_date": "2027-03-20T23:55:00+0330",
+      "online": true,
+      "city_name": "",
+      "minimum_ticket_price": 0,
+      "maximum_ticket_price": 0,
+      "organization_name": "آموزش لیوسا",
+      "organization_slug": "آموزش-لیوسا-091789"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "data": [
+    {
+      "id": 87,
+      "name": "تهران",
+      "events_count": 110,
+      "province": {
+        "data": {
+          "name": "تهران"
+        }
+      }
+    },
+    {
+      "id": 45,
+      "name": "اصفهان",
+      "events_count": 16,
+      "province": {
+        "data": {
+          "name": "اصفهان"
+        }
+      }
+    }
+  ]
+}

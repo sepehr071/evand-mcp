@@ -1,0 +1,47 @@
+{
+  "data": [
+    {
+      "name": "دوره جامع پاییزه برنامه نویسی و هوش\u200cمصنوعی دانشگاه هاروارد ",
+      "slug": "fall",
+      "start_date": "2026-12-21T20:00:00+0330",
+      "end_date": "2027-01-20T20:58:00+0330",
+      "online": "yes",
+      "city_name": "",
+      "minimum_ticket_price": 3890000,
+      "maximum_ticket_price": 5890000,
+      "ended": false,
+      "soldout": false,
+      "organization": {
+        "data": {
+          "name": "CS50xTehran",
+          "slug": "cs50xtehran"
+        }
+      }
+    },
+    {
+      "name": "دوره جامع زمستانه برنامه نویسی هاروارد در ایران",
+      "slug": "winter2027",
+      "start_date": "2027-01-04T20:00:00+0330",
+      "end_date": "2027-04-20T20:00:00+0330",
+      "online": "yes",
+      "city_name": "",
+      "minimum_ticket_price": 5990000,
+      "maximum_ticket_price": 6990000,
+      "ended": false,
+      "soldout": false,
+      "organization": {
+        "data": {
+          "name": "CS50x Iran",
+          "slug": "cs50"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "pagination": {
+      "total": 14,
+      "current_page": 1,
+      "total_pages": 4
+    }
+  }
+}
